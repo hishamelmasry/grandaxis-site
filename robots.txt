@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ingeniatorai.com/sitemap.xml
